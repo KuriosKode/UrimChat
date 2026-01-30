@@ -1,0 +1,66 @@
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #475569;
+  /* Slate 600 - Softer body text */
+  background-color: #FAFAFA;
+  /* Very light subtle grey bg to reduce starkness */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Brand Colors - Refined */
+  --color-bg: #FAFAFA;
+  --color-surface: #FFFFFF;
+  --color-dark: #1E293B;
+  /* Slate 800 - Softer than pure black */
+  --color-primary: #3B82F6;
+  /* Bright Blue */
+  --color-accent: #F97316;
+  /* Lively Orange */
+
+  /* Modern Gradients - Subtle */
+  --gradient-text: linear-gradient(135deg, #1E293B 0%, #334155 100%);
+  --gradient-primary: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+  --gradient-glow: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.15), transparent 70%);
+
+  /* Shadows - Super Soft */
+  --shadow-sm: 0 2px 4px rgba(148, 163, 184, 0.1);
+  --shadow-md: 0 10px 30px -10px rgba(148, 163, 184, 0.15);
+  --shadow-lg: 0 20px 40px -10px rgba(148, 163, 184, 0.2);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--color-dark);
+  letter-spacing: -0.03em;
+  /* Tighter modern tracking */
+  line-height: 1.2;
+}
+
+/* Button Reset */
+button {
+  font-family: inherit;
+}
